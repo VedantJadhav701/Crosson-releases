@@ -1,0 +1,25 @@
+Crosson
+Copyright (c) 2026 Vedant Jadhav. All rights reserved.
+
+You may
+  - download the game from the page of its owner, install it and play it for free, alone or with friends
+  - show pictures and videos of it, also on channels that earn money
+
+Without written permission of the owner you may not
+  - copy, publish, upload or sell the game or any part of it
+  - change it, or make another game or product from it or from any part of it
+  - take it apart, decompile or decrypt it, or go around its protection, except where the law allows this in spite of these words
+  - use the name Crosson or its logo for anything else
+
+The code, the design and the name of the game belong to Vedant Jadhav.
+
+Work of other people
+The game also contains models, pictures, sounds, recordings, fonts and libraries of other people. They belong to their
+makers and stay under their own licences, which are named in the credits of the game. Nothing in this text takes away
+any right that those licences give you.
+
+No warranty
+The game is given as it is, without warranty of any kind. As far as the law allows, the owner is not liable for any damage
+that comes from its use.
+
+Owner: Vedant Jadhav, Pune, India, https://vedantjadhav-ai.vercel.app
